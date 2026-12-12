@@ -309,7 +309,7 @@ yum makecache
 &lt;li&gt;&lt;code&gt;${标签:info|Cloudflare Worker}&lt;/code&gt; 显示在下面的标签&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;${类别:应*用}&lt;/code&gt; 可自行配置类别*&lt;/li&gt;
 &lt;/ul&gt;
-</content:encoded><category>运维部署</category></item><item><title>Vercel 部署站点提速指南</title><link>https://blog.june.ink/posts/vercel-boost/</link><guid isPermaLink="true">https://blog.june.ink/posts/vercel-boost/</guid><description>Vercel是一个前端部署平台，在亚洲设有多个节点。随着香港节点的访问速度下降，本文提出了一种通过手动解析到其他亚洲节点如台湾、韩国、日本和新加坡等，以分担压力并提升访问速度的方法。具体操作包括在Vercel上绑定自定义域名，将域名CNAME指向&apos;vercel.cdn.yt-blog.top&apos;，从而实现加速。虽然能显著提升速度，但使用者需要自行评估稳定性和可用性。</description><pubDate>Wed, 31 Jul 2024 20:17:51 GMT</pubDate><content:encoded>&lt;h2&gt;背景介绍&lt;/h2&gt;
+</content:encoded><category>运维部署</category></item><item><title>Vercel 部署站点提速指南</title><link>https://blog.june.ink/posts/vercel-boost/</link><guid isPermaLink="true">https://blog.june.ink/posts/vercel-boost/</guid><description>Vercel是一个前端部署平台，在亚洲设有多个节点。随着香港节点的访问速度下降，本文提出了一种通过手动解析到其他亚洲节点如台湾、韩国、日本和新加坡等，以分担压力并提升访问速度的方法。具体操作包括在Vercel上绑定自定义域名，将域名CNAME指向&apos;vercel.cdn.fgx0.cn&apos;，从而实现加速。虽然能显著提升速度，但使用者需要自行评估稳定性和可用性。</description><pubDate>Wed, 31 Jul 2024 20:17:51 GMT</pubDate><content:encoded>&lt;h2&gt;背景介绍&lt;/h2&gt;
 &lt;p&gt;Vercel 是一个广泛使用的前端部署平台，不仅支持 Hexo 博客的托管，还能部署多种服务。很多站长选择将网站托管在 Vercel，尤其是选择距离中国大陆最近的香港节点。然而，随着使用人数的增加，香港节点的访问速度逐渐变慢。为了改善这一状况，本文推荐一种使用加速节点的方法，提升 Vercel 部署站点的访问速度。&lt;/p&gt;
 &lt;h2&gt;加速方案&lt;/h2&gt;
 &lt;h3&gt;基本原理&lt;/h3&gt;
@@ -322,12 +322,12 @@ yum makecache
 &lt;li&gt;选择您的项目，进入项目设置。&lt;/li&gt;
 &lt;li&gt;在 &quot;Domains&quot; 部分，添加您的自定义域名并验证所有权。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h4&gt;2. 设置域名 CNAME 为 &lt;code&gt;vercel.cdn.yt-blog.top&lt;/code&gt;&lt;/h4&gt;
-&lt;p&gt;接下来，修改您的域名 DNS 配置，将 CNAME 记录指向 &lt;code&gt;vercel.cdn.yt-blog.top&lt;/code&gt;：&lt;/p&gt;
+&lt;h4&gt;2. 设置域名 CNAME 为 &lt;code&gt;vercel.cdn.fgx0.cn&lt;/code&gt;&lt;/h4&gt;
+&lt;p&gt;接下来，修改您的域名 DNS 配置，将 CNAME 记录指向 &lt;code&gt;vercel.cdn.fgx0.cn&lt;/code&gt;：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;进入您的域名管理后台（通常由域名注册商提供）。&lt;/li&gt;
 &lt;li&gt;找到需要优化的域名的 DNS 配置。&lt;/li&gt;
-&lt;li&gt;修改 CNAME 记录，将原来的 &lt;code&gt;cname.vercel.com&lt;/code&gt; 替换为 &lt;code&gt;vercel.cdn.yt-blog.top&lt;/code&gt;。&lt;/li&gt;
+&lt;li&gt;修改 CNAME 记录，将原来的 &lt;code&gt;cname.vercel.com&lt;/code&gt; 替换为 &lt;code&gt;vercel.cdn.fgx0.cn&lt;/code&gt;。&lt;/li&gt;
 &lt;li&gt;保存配置，等待 DNS 生效。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4&gt;3. 完工&lt;/h4&gt;
